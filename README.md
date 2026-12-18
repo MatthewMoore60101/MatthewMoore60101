@@ -1,16 +1,16 @@
-## Hi there 👋
+# Yo, I'm MatthewMoore60101 🌌
 
-<!--
-**MatthewMoore60101/MatthewMoore60101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data engineer. Writing software, learning in public.
 
-Here are some ideas to get you started:
+> Hey all! Simplifying complicated things • Go & Docker 🔧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 🎯 Interested in web performance and Python
+- 🔭 Currently building a weekend experiment
+
+### Interests
+
+- web performance
+- Python
+- performance
